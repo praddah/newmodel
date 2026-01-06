@@ -1,0 +1,2 @@
+# newmodel
+for all members
